@@ -8,4 +8,6 @@ All schematics are made with www.draw.io.
 ## **Analog Measurements**
 [Schematic as XML](sensors/schematics/analog_measurements.xml)
 
-![Schematic as PDF](sensors/pdfs/analog_measurements.pdf)
+[Schematic as PDF](sensors/pdfs/analog_measurements.pdf)
+
+![Schematic](sensors/pictures/analog_measurements.png)
