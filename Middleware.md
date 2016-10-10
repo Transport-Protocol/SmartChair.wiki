@@ -1,4 +1,6 @@
-#Middleware Properties File(RaspPi)
+# **Middleware**
+
+## Properties File(RaspPi)
 
 __chairId (UUID)__
 
