@@ -4,9 +4,12 @@ This section describes the used protocols between the three core teams.
 ## **Sensors <-> Middleware**
 For the communication we use a JSON formatted string with the following format.
 
+Current Version: 2
+
 ```
 {
   "version":Integer,
+  "timestamp": unix timestamp,
   "sensortype":"String",
   "values":[
     {
@@ -17,12 +20,14 @@ For the communication we use a JSON formatted string with the following format.
 ```
 Valid values:
 + version: Integers beginning with 1 and incremented by 1 with every change.
++ timestamp: unix timestamp
 + sensor: Several valid types [unit]:
     + pressure [gram]
     + temperature [°C]
-    + accelerometer [yet not confirmed] possible:[deg/s]
+    + acceleration [yet not confirmed] possible:[deg/s]
+    + gyroscope [yet not confirmed] possible:[deg]
     + microphone [yet not confirmed] possible:[dB]
-    + distance_sensor [cm]
+    + distance [cm]
 + values: Array of entries:
     + id: as an integer beginning with 0
     + value: as an integer
@@ -32,6 +37,7 @@ Example:
 ```
 {
    "version":1,
+   "timestamp": unix timestamp,
    "sensortype":"pressure",
    "values":[
       {
