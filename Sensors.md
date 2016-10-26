@@ -49,3 +49,14 @@ Required Sensors
 [Schematic as PDF](sensors/pdfs/analog_measurements.pdf)
 
 ![Schematic](sensors/pictures/analog_measurements.png)
+
+## **I2C Gyroscope**
+For the second I2C address we need to connect the AD0 pin to 3.3V.
+The Raspberry Pi board has a pull up resistor to make AD0 default low or high.  
+
+[Schematic as XML]: <sensors/schematics/circuit_i2c.xml>
+
+[Schematic as PDF]: <sensors/pdfs/circuit_i2c.pdf>
+
+![Schematic](sensors/pictures/circuit_i2c.png)
+
