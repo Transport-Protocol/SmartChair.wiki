@@ -4,6 +4,7 @@ All schematics are made with www.draw.io.
 ## **Overview**
 
 ## **Architecture**
+Component diagram - Architecture team_sensors
 
 ![Schematic](sensors/pictures/component_raspy_arduino.jpg)
 
