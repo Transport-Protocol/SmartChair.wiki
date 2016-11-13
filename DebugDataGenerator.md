@@ -25,3 +25,6 @@ Set the delay between messages in ms. Standardvalue is 1 ms.
 ### Number of messages:
     numData INT
 Set the number of messages. Standardvalue is 10 messages.
+### Daemon
+    daemon
+The DebugDataGenerator runs until it gets killed (CTRL + C)
