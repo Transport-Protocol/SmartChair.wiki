@@ -43,7 +43,7 @@ Es wird Big-Endian verwenden
  Fehlerfall:
 ```
   <<< [ SessionID ] [ PaketID ] [ Fehlercode ] [Anzahl Daten ( 16Bit )]
-        Anzahl*([Daten ( 16Bit )])
+        Anzahl*([Daten ( 8Bit )])
 ```
 
 ### Session Abbau
