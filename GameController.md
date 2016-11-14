@@ -51,3 +51,18 @@ Es wird Big-Endian verwenden
   >>> [ SessionID ] [ PaketID ] [ 0 (8bit) ]
   <<< [ version ] [ 0 (16 Bit)]
 ```
+
+# Joystick device Belegung
+
+## Device 01 X-Achse
+Ein signierter 16bit Wert, giebt die position auf der X-Achse an, 0 ist neutralstellung
+
+## Device 02 Y-Achse
+Ein signierter 16bit Wert, giebt die position auf der Y-Achse an, 0 ist neutralstellung
+
+## Device 03 Button 0 bis 15
+Eine 16 Bit bitmap 
+
+## Device 04 Button 16 bis 31
+Eine 16 Bit bitmap
+
