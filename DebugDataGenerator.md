@@ -28,3 +28,6 @@ Set the number of messages. Standardvalue is 10 messages.
 ### Daemon
     daemon
 The DebugDataGenerator runs until it gets killed (CTRL + C)
+###Sensortypes
+    temperature || pressure || distance || acceleration || gyroscope || microphone || location
+Sets the Sensortypes, which will be generated. Can be used in every combination.
