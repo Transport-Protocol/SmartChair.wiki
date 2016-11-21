@@ -53,16 +53,26 @@ Es wird Big-Endian verwenden
 ```
 
 # Joystick device Belegung
+alle IDs unterhalb von 0x0100 sind für den Joystick reserviert
 
-## Device 01 X-Achse
+## Device 0x0001 X-Achse
 Ein signierter 16bit Wert, giebt die position auf der X-Achse an, 0 ist neutralstellung
 
-## Device 02 Y-Achse
+## Device 0x0002 Y-Achse
 Ein signierter 16bit Wert, giebt die position auf der Y-Achse an, 0 ist neutralstellung
 
-## Device 03 Button 0 bis 15
+## Device 0x0003 Button 0 bis 15
 Eine 16 Bit bitmap 
 
-## Device 04 Button 16 bis 31
+## Device 0x0004 Button 16 bis 31
 Eine 16 Bit bitmap
 
+# Tastaktur device Belegung
+alle IDs zwischen 0x0100(einschließlich) und 0x0200 sind für Die Tastaktur reserviert 
+
+##device 0x0100 Beliebiger ascii wert
+Daten : [8bit 0] [ 8Bit Ascii wert ]
+
+##device 0x0101 Arrow UP
+Daten : [16bit duration] 
+Die taste arraow Up wird für duration gedrückt, 
