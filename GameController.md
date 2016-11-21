@@ -71,8 +71,24 @@ Eine 16 Bit bitmap
 alle IDs zwischen 0x0100(einschließlich) und 0x0200 sind für Die Tastaktur reserviert 
 
 ##device 0x0100 Beliebiger ascii wert
-Daten : [8bit 0] [ 8Bit Ascii wert ]
+Daten : [8bit duration] [ 8Bit Ascii wert ]
+die taste für den ascii code wird duration millisekunden gedrückt
 
-##device 0x0101 Arrow UP
+##device 0x0101 Arrow Up
 Daten : [16bit duration] 
-Die taste arraow Up wird für duration gedrückt, 
+Die Taste wird für duration millisekunden gedrückt, ein sollte die taste noch gedrückt sein, so wird der wert überschirben
+
+
+##device 0x0102 Arrow Right
+Daten : [16bit duration] 
+Die Taste wird für duration millisekunden gedrückt, ein sollte die taste noch gedrückt sein, so wird der wert überschirben
+
+
+##device 0x0103 Arrow Down
+Daten : [16bit duration] 
+Die Taste wird für duration millisekunden gedrückt, ein sollte die taste noch gedrückt sein, so wird der wert überschirben
+
+
+##device 0x0104 Arrow Left
+Daten : [16bit duration] 
+Die Taste wird für duration millisekunden gedrückt, ein sollte die taste noch gedrückt sein, so wird der wert überschirben
