@@ -70,7 +70,8 @@ Eine 16 Bit bitmap
 # Tastaktur device Belegung
 alle IDs zwischen 0x0100(einschließlich) und 0x0200 sind für Die Tastaktur reserviert 
 
-##device 0x0100 Beliebiger ascii wert
-Daten : [8bit duration] [ 8Bit Ascii wert ]
-die taste für den ascii code wird duration millisekunden gedrückt
-for special keys see https://www.arduino.cc/en/Reference/KeyboardModifiers
+##device 0x01XX Beliebiger ascii wert
+Wobei XX der ASCII wert ist, für besondere taste siehe https://www.arduino.cc/en/Reference/KeyboardModifiers
+Daten : [ 16bit duration ]
+die taste für den ascii code wird duration millisekunden gedrückt, sollte für die tast
+e bereits eine duration anliegen, so wird diese aktualisiert.
