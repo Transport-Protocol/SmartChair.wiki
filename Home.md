@@ -13,3 +13,6 @@ Please try to use english language and try to keep it short.
 
 ## Database
 [[Database]]
+
+## Assembly
+[[Chair Assembly Instructions]]
