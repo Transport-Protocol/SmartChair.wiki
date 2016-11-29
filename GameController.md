@@ -69,14 +69,17 @@ Eine 16 Bit bitmap
 
 ## Device 0x0005 Orange LED
 0=false
+
 !0=true
 
 ## Device 0x0006 Green LED
 0=false
+
 !0=true
 
 ## Device 0x0007 Red LED
 0=false
+
 !0=true
 
 # Tastaktur device Belegung
