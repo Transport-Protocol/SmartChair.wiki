@@ -67,21 +67,6 @@ Eine 16 Bit bitmap
 ## Device 0x0004 Button 16 bis 31
 Eine 16 Bit bitmap
 
-## Device 0x0005 Orange LED
-0=aus
-
-!0=an
-
-## Device 0x0006 Green LED
-0=aus
-
-!0=an
-
-## Device 0x0007 Red LED
-0=aus
-
-!0=an
-
 # Tastaktur device Belegung
 alle IDs zwischen 0x0100(einschließlich) und 0x0200 sind für Die Tastaktur reserviert 
 
@@ -90,3 +75,20 @@ Wobei XX der ASCII wert ist, für besondere taste siehe https://www.arduino.cc/e
 Daten : [ 16bit duration ]
 die taste für den ascii code wird duration millisekunden gedrückt, sollte für die tast
 e bereits eine duration anliegen, so wird diese aktualisiert.
+
+#Hardware interaction
+0x0200(inclusive)- 0x0300
+## Device 0x0200 Orange LED
+0=aus
+
+!0=an
+
+## Device 0x0201 Green LED
+0=aus
+
+!0=an
+
+## Device 0x0202 Red LED
+0=aus
+
+!0=an
