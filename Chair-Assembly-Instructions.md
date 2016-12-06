@@ -136,7 +136,6 @@ Look at the chair from front. Remove the back rest from the chair by removing th
 
 ## Box
  + mark the location for the drilling.
- ???? Maße eibauen.
 
 ![Schematic](sensors/assembly/pictures/09_box_001.jpg)
 
@@ -170,10 +169,6 @@ Look at the chair from front. Remove the back rest from the chair by removing th
 
 ![Schematic](sensors/assembly/pictures/09_box_015.jpg)
 
----
-Hier noch Bilder die das anlöten an die Platine und den Stecker zeigen.
-
----
 
  + tie the box with cable ties at the back rest mount.
  + tie the power bank to the side of the box.
