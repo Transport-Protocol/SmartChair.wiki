@@ -3,6 +3,41 @@ All schematics are made with www.draw.io.
 
 ## **Overview**
 
+## **Lessons Learned**
++ use flexible conductors for all wires which are reaching out of the box. To avoid conductor breaks.
+
+## **TODOs**
++ install the Pi serial patch, to increase the baudrate to 250000.
++ redesign for the serial protocol. That can increase serial speed.
+  + serial protocol values not as characters instead use simple integer values.
+  + Currently the values are requested every time you want them. The request includes a request char sequence.
++ The Python program is not able to run in less then 10 millisecond intervals. The problem is not fixed yet.
+
+## **System Start**
+The python script **main.py** is located in SmartChair/sensors/pi_python/main.py!  
+
+The following command shows all available flags.
+```
+sudo python3 main.py --help
+```
+
+If you want to start the program with pressure sensor (every two seconds )evaluation, then type:
+```
+sudo python3 main.py --pressure 2.0
+```
+
+When you want to push Messages to rabbitMQ, then type:
+```
+sudo python3 main.py --pressure 2.0 --rabbitMQ
+```
+Without the **--rabbitMQ** flag, all messages will be printed in the console.
+
+All valid parameters can be requested if you type:
+```
+sudo python3 main.py --help
+```
+
+
 ## **Architecture**
 Component diagram - Architecture team_sensors
 
@@ -59,4 +94,3 @@ The Raspberry Pi board has a pull up resistor to make AD0 default low or high.
 [Schematic as PDF]: <sensors/pdfs/circuit_i2c.pdf>
 
 ![Schematic](sensors/pictures/circuit_i2c.png)
-
