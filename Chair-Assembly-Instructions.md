@@ -181,6 +181,15 @@ Look at the chair from front. Remove the back rest from the chair by removing th
 ## Finished
 ![Schematic](sensors/assembly/pictures/10_finished_001.jpg)
 
+## Installation and configuration
+On the Raspberry Pi runs a raspbian image, which is expanded by following packages
++ python3 - interpreter for python files
++ pyserial - to exchange data between the arduino nano and the raspberry pi
++ pika - to push data into the rabbitMQ
++ I2C - to use the i2c smBus
+
+---
++ I2C is not turned on by default. We can use raspi-config to enable it.
 
 ## Tools
 Short list of used tools
