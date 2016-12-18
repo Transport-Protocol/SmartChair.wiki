@@ -28,3 +28,6 @@ after this, in /yourPath/SmartChair/database run the following command in termin
 
 this will start the server and notify you with the respective address and port it runs on when complete.
 After this, open any browser and open the given address. 
+
+#Sequence
+
