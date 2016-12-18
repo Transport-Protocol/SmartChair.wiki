@@ -14,6 +14,12 @@ in /yourPath/SmartChair/database/server
 
 All required libs (except the ones listed under #requirements) will be downloaded. There may occur some warnings; these can be ignored, as long as there are no errors.
 
+Note: Due to an import bug it is necessary to manually move the **socket.io.js** from  
+  
+/yourPath/SmartChair/database/node_modules/socket.io-client/dist  
+to  
+/yourPath/SmartChair/database/node_modules/socket.io-client/
+
 #Starting the application: 
 Make sure the InfluxDB is up and running.
 after this, in /yourPath/SmartChair/database run the following command in terminal/command line:
