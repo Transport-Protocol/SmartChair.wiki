@@ -31,6 +31,8 @@ After this, open any browser and open the given address.
 
 #Sequence
 
+Following illustration shows the sequence from starting the server to displaying the components  
+
 ![Sequence CLARC](https://picload.org/image/ralcciwl/sequenzdiagramm.png)
 
 #Components
