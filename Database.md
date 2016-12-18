@@ -4,16 +4,15 @@
 - npm
 
 #Installation:
-After cloning the Project, the required modules/libraries have to be downloaded.
-To do so, execute the following command inside terminal/command line
+After cloning the Project, the required modules/libraries have to be downloaded. To do so, execute the following command inside terminal/command line
 
 	npm install
 
-in /yourPath/SmartChair/database and  
+in /yourPath/SmartChair/database  
+and  
 in /yourPath/SmartChair/database/server
 
-All required libs (except the ones listed under #requirements) will be downloaded.  
-There may occur some warnings; these can be ignored, as long as there are no errors.
+All required libs (except the ones listed under #requirements) will be downloaded. There may occur some warnings; these can be ignored, as long as there are no errors.
 
 #Starting the application: 
 Make sure the InfluxDB is up and running.
