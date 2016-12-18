@@ -9,10 +9,10 @@ To do so, execute the following command inside terminal/command line
 
 	npm install
 
-in /yourPath/SmartChair/database and
+in /yourPath/SmartChair/database and  
 in /yourPath/SmartChair/database/server
 
-All required libs (except the ones listed under #requirements) will be downloaded
+All required libs (except the ones listed under #requirements) will be downloaded.  
 There may occur some warnings; these can be ignored, as long as there are no errors.
 
 #Starting the application: 
