@@ -41,5 +41,6 @@ Following illustration shows the sequence from starting the server to displaying
 ![Sequence CLARC](https://picload.org/image/ralcciwl/sequenzdiagramm.png)
 
 #Components
-Overview of the components used for this project
+Overview of the components used for this project  
+
 ![Components CLARC](https://picload.org/image/ralciplg/uml_components.png)
