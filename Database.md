@@ -42,4 +42,4 @@ Following illustration shows the sequence from starting the server to displaying
 
 #Components
 
-![Components CLARC](https://picload.org/image/ralcicap/uml_components.png)
+![Components CLARC](https://picload.org/image/ralciplg/uml_components.png)
