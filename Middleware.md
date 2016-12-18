@@ -11,6 +11,6 @@ Dieses Modul empfängt die Daten vom MWRP über die MQ2 und speichert diese in d
 ### ChatConsumer:
 Dieses Modul empfängt die Daten vom MWRP über die MQ2, wertet diese Daten aus, z.B. zu welchem Stuhl sie gehören, und pusht eine ChatMessage in die MQ2. Diese ChatMessages können von Consumern verarbeitet werden (Twitter- oder SlackConsumer) um Nachrichten für Posts zu generieren.
 
-[Messagequeuenames](https://github.com/Transport-Protocol/SmartChair/wiki/Protocols-Dataschemes#message-queue-names)
+## [Messagequeuenames](https://github.com/Transport-Protocol/SmartChair/wiki/Protocols-Dataschemes#message-queue-names)
 
-[ConfigurationProperties](https://github.com/Transport-Protocol/SmartChair/wiki/Middleware-Properties)
+## [ConfigurationProperties](https://github.com/Transport-Protocol/SmartChair/wiki/Middleware-Properties)
