@@ -1,4 +1,22 @@
-# Joystick Protokoll Spezifikation
+# Algemein
+
+Der Game controler lauscht auf Port 6524, Der Port ist in der Conifg der ESP firmware frei konfigurierbar
+
+
+# Wlan Konfigurierung
+
+Die WLan zugangsdaten können über die USB schnittstellen dirkt am nodeMCU konfiguriert werden:
+
+1. Den nodeMCU direkt mittels USB mit dem Rechner Verbidngen
+2. den Taster neben den LEDs Betätigen, gleichzeitig den reset taster des nodeMCU betätigen
+3. Der nodeMCU ist nun mit einer Baudrate von 115200 über seine serielle schnittstelle zu ereichen.
+4. Das Passwort und die SSID müssen nun wie folgt übertragen werden : "TssidTpassT" wobei T ein beliebiger 8bit wert sein Kann, er dient als Seperatur. T kann etwa 0x00 sein.
+5. Den nodeMCU neu starten, Wlan zugang ist nun Konfiguriert  
+ 
+
+
+
+# Protokoll Spezifikation
 
 Es wird Big-Endian verwenden
 
