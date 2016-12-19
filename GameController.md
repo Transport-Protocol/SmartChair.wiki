@@ -14,6 +14,8 @@ Die WLan zugangsdaten können über die USB schnittstellen dirkt am nodeMCU konf
 5. Den nodeMCU neu starten, Wlan zugang ist nun Konfiguriert  
  
 
+# Schaltplan
+Der SChltplan wurde mittels draw.io erstellt, und liegt in for einer grafik und einer XML Datei Vor.
 
 
 # Protokoll Spezifikation
