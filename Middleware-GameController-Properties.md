@@ -40,7 +40,7 @@ _The bigger the threshold value, the harder it is to press a key._
 
 __keyForward (String)__
 
-_The keycode (decimal or hexadecimal prepended with '0x') or name of a key for forward movement. _
+_The keycode (decimal or hexadecimal prepended with '0x') or name of a key for forward movement._
 * __Default-Value:__ ARROW_UP
 * __Example:__ 
 ```
@@ -54,7 +54,7 @@ keyForward=0xDA
 
 __keyBackward (String)__
 
-_The keycode (decimal or hexadecimal prepended with '0x') or name of a key for forward movement. _
+_The keycode (decimal or hexadecimal prepended with '0x') or name of a key for forward movement._
 * __Default-Value:__ ARROW_UP
 * __Example:__ 
 ```
@@ -68,7 +68,7 @@ keyForward=0xD9
 
 __keyLeft (String)__
 
-_The keycode (decimal or hexadecimal prepended with '0x') or name of a key for forward movement. _
+_The keycode (decimal or hexadecimal prepended with '0x') or name of a key for forward movement._
 * __Default-Value:__ ARROW_LEFT
 * __Example:__ 
 ```
@@ -82,7 +82,7 @@ keyForward=0xD8
 
 __keyRight (String)__
 
-_The keycode (decimal or hexadecimal prepended with '0x') or name of a key for forward movement. _
+_The keycode (decimal or hexadecimal prepended with '0x') or name of a key for forward movement._
 * __Default-Value:__ ARROW_RIGHT
 * __Example:__ 
 ```
@@ -96,7 +96,7 @@ keyForward=0xD7
 
 __keyHop (String)__
 
-_The keycode (decimal or hexadecimal prepended with '0x') or name of a key for forward movement. _
+_The keycode (decimal or hexadecimal prepended with '0x') or name of a key for forward movement._
 * __Default-Value:__ SPACE
 * __Example:__ 
 ```
