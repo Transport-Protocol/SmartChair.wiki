@@ -9,7 +9,7 @@ Current Version: 2
 ```
 {
   "version":Integer,
-  "timestamp": unix timestamp,
+  "timestamp": unix timestamp (milliseconds),
   "sensortype":"String",
   "values":[
     {
@@ -20,13 +20,13 @@ Current Version: 2
 ```
 Valid values:
 + version: Integers beginning with 1 and incremented by 1 with every change.
-+ timestamp: unix timestamp
++ timestamp: unix timestamp (milliseconds)
 + sensor: Several valid types [unit]:
     + pressure [gram]
     + temperature [°C]
-    + acceleration [yet not confirmed] possible:[deg/s]
-    + gyroscope [yet not confirmed] possible:[deg]
-    + microphone [yet not confirmed] possible:[dB]
+    + acceleration [unknown] possible:[deg/s]
+    + gyroscope [unknown] possible:[deg]
+    + microphone [unknown] possible:[dB]
     + distance [cm]
 + values: Array of entries:
     + id: as an integer beginning with 0
@@ -37,7 +37,7 @@ Example:
 ```
 {
    "version":1,
-   "timestamp": unix timestamp,
+   "timestamp": unix timestamp (milliseconds),
    "sensortype":"pressure",
    "values":[
       {
