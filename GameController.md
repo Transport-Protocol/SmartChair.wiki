@@ -14,8 +14,11 @@ The WiFi SSID and password, the ESP should connect to, can be configured via USB
  
 
 # Circuit diagram 
-The circuit diagram has been created with draw.io and is available as an image or an XML file. (WHERE???)
+The circuit diagram has been created with draw.io and is available as an image or an XML file. 
 
+![schltplan ](https://raw.githubusercontent.com/Transport-Protocol/SmartChair/master/gameController/doku/schaltplan.png)
+
+the XML file is Located at "SmartChair/gameController/doku/schaltplan.xml"
 
 # Protocol Specification
 
