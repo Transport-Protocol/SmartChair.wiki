@@ -231,3 +231,5 @@ Small parts:
 + Perfboard
 + SubD connector
 + Single conductor 4 different colours
+     
+For fotos and demo look at [Facebook](https://www.facebook.com/CADS.HAW.HAMBURG/) or at our homepage [CaDS Group at HAW HAmburg](www.scimbe.de)
