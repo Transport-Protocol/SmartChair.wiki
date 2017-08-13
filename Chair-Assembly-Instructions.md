@@ -1,4 +1,4 @@
-![Unser Projekt](https://scontent-fra3-1.xx.fbcdn.net/v/t31.0-8/15384430_1659756847656967_3189949372140201718_o.jpg?oh=cb2bdfae699b41ea180978a210b4cfb4&oe=5951EABF)
+
 
 # Assembly Instructions
 
