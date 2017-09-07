@@ -234,4 +234,4 @@ Small parts:
 + SubD connector
 + Single conductor 4 different colours
      
-For fotos and demo look at [Facebook](https://www.facebook.com/CADS.HAW.HAMBURG/) or at our homepage [CaDS Group at HAW HAmburg](www.scimbe.de)
+For fotos and demo look at [Facebook](https://www.facebook.com/CADS.HAW.HAMBURG/) or at our homepage [CaDS Group at HAW HAmburg](http://www.scimbe.de)
