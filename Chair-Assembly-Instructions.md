@@ -17,6 +17,13 @@
 
 [Schematic as PDF](sensors/pdfs/analog_measurements.pdf)
 
+#### **Sub-D Plug**
+![Schematic](sensors/pictures/sub-d.png)
+
+[Schematic as XML](sensors/schematics/sub-d.xml)
+
+[Schematic as PDF](sensors/pdfs/sub-d.pdf)
+
 #### **I2C Gyroscope**
 For the second I2C address we need to connect the AD0 pin to 3.3V.
 The Raspberry Pi board has a pull up resistor to make AD0 default low or high.  
@@ -233,5 +240,5 @@ Small parts:
 + Perfboard
 + SubD connector
 + Single conductor 4 different colours
-     
+
 For fotos and demo look at [Facebook](https://www.facebook.com/CADS.HAW.HAMBURG/) or at our homepage [CaDS Group at HAW HAmburg](http://www.scimbe.de)
