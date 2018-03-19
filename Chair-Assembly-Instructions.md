@@ -45,6 +45,50 @@ The Raspberry Pi board has a pull up resistor to make AD0 default low or high.
 + never fold the ***pressure sensors***. The sensors are not very resistent against bending and folding. Always fix them to a solid and even surface.
 + the ***distance sensor*** needs an even and not glossy surface that it looks on.
 
+### Preparations
+Preparations to be done before installing the sensors:
+ + Remove the black backcover of the back rest. If it is possible, try to remove the backcover without cutting the holding pins. If that is not possible, use the tinsnips to cut the black holding pins.
+ + Remove all staples which fix the black back rest fabric. Use the side cutter.
+ + Remove all staples which fix the seating fabric. Use the side cutter.
+
+![Schematic](sensors/assembly/pictures_v2/001_chair.jpg)
+![Schematic](sensors/assembly/pictures_v2/002_chair.jpg)
+
+### Sensor Locations
+Mark the sensor places on the wooden surface.
+
+![Schematic](sensors/assembly/pictures_v2/003_chair.jpg)
+![Schematic](sensors/assembly/pictures_v2/004_chair.jpg)
+![Schematic](sensors/assembly/pictures_v2/005_chair.jpg)
+![Schematic](sensors/assembly/pictures_v2/006_chair.jpg)
+![Schematic](sensors/assembly/pictures_v2/007_chair.jpg)
+
++ Use the adhesive surface of the sensor to fix the sensor to the wooden surface.
++ Locate the wires as shown in the pictures and solder them to the sensors.
+
+![Schematic](sensors/assembly/pictures_v2/008_chair.jpg)
+![Schematic](sensors/assembly/pictures_v2/009_chair.jpg)
+![Schematic](sensors/assembly/pictures_v2/010_chair.jpg)
+![Schematic](sensors/assembly/pictures_v2/011_chair.jpg)
+![Schematic](sensors/assembly/pictures_v2/012_chair.jpg)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### Untouched chair
 ![Schematic](sensors/assembly/pictures/01_first_steps_001.jpg)
 
@@ -196,6 +240,7 @@ On the Raspberry Pi runs a raspbian image, which is expanded by following packag
 + pyserial - to exchange data between the arduino nano and the raspberry pi
 + pika - to push data into the rabbitMQ
 + I2C - to use the i2c smBus
++
 
 ---
 + I2C is not turned on by default. We can use raspi-config to enable it.
@@ -220,7 +265,7 @@ Conrad:
 + Mini USB
 + Box
 + Digital Temperature-Sensor TSIC306
-+ Pressure-Sensor GP2Y0A21YK0F
++ Distanzsensor GP2Y0A21YK0F
 + Pressure-Sensor Interlink FSR406
 + PowerBank
 
