@@ -137,7 +137,7 @@ Look at the chair from front. Remove the back rest from the chair by removing th
 
  + The temperature sensor is attached to the subD connector. Like shown in the subD Schematic:
 
-![Schematic](sensors/assembly/pictures/08_subD_001.png)
+![Schematic](sensors/pictures/sub-d.png)
 
  and the analog_measurements schematic:
 
