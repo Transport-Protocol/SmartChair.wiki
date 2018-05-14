@@ -207,7 +207,7 @@ Short list of used tools
 ## Components
 List of used components
 Conrad:
-+ Raspberry PI 3
++ Raspberry PI 3 B
 + MicroSD
 + Micro USB
 + Mini USB
@@ -233,5 +233,5 @@ Small parts:
 + Perfboard
 + SubD connector
 + Single conductor 4 different colours
-     
+
 For fotos and demo look at [Facebook](https://www.facebook.com/CADS.HAW.HAMBURG/) or at our homepage [CaDS Group at HAW HAmburg](www.scimbe.de)

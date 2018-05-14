@@ -102,7 +102,7 @@ Short list of used tools
 ## Components
 List of used components
 Conrad:
-+ Raspberry PI 3
++ Raspberry PI 3 B
 + MicroSD
 + Micro USB
 + Mini USB
@@ -123,7 +123,7 @@ Amazon:
 Small parts:
 + Cable ties
 + Electrical tape
-+ Resistor 1K und 10K
++ Resistors 1K Ohm
 + Screws, Spacer, nut, shim, etc.
 + Perfboard
 + SubD connector
