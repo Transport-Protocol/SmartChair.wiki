@@ -15,5 +15,5 @@ Please try to use english language and try to keep it short.
 [[Database]]
 
 ## Assembly
-[[Chair Assembly Instructions V1]] 
+[[Chair Assembly Instructions V1]]  
 [[Chair Assembly Instructions V2]]
